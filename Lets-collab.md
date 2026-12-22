@@ -91,13 +91,13 @@ systemctl restart ssh.socket ssh
 
 ![sahasap บน Android](/images/sahasap-lc.jpg)
 
-#### pichayachai — macOS (Terminal)
-
-![pichayachai บน macOS](/images/pichayachai-lc.png)
-
 #### chanon — iPadOS (WebSSH)
 
 ![chanon บน iPadOS](/images/chanon-lc.png)
+
+#### pichayachai — macOS (Terminal)
+
+![pichayachai บน macOS](/images/pichayachai-lc.png)
 
 ---
 
