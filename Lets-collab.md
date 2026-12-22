@@ -83,21 +83,21 @@ systemctl restart ssh.socket ssh
 
 ผลลัพธ์ `who` แสดงผู้ใช้ทั้งสามคนที่เชื่อมต่ออยู่พร้อมกัน พร้อม IP ต้นทางของแต่ละเครื่อง
 
-![ผลลัพธ์ who บนเซิร์ฟเวอร์](server.png)
+![ผลลัพธ์ who บนเซิร์ฟเวอร์](/images/server-lc.png)
 
 ### ฝั่งผู้ใช้
 
+#### sahasap — Android (Termius)
+
+![sahasap บน Android](/images/sahasap-lc.jpg)
+
 #### pichayachai — macOS (Terminal)
 
-![pichayachai บน macOS](pichayachai.png)
+![pichayachai บน macOS](/images/pichayachai-lc.png)
 
 #### chanon — iPadOS (WebSSH)
 
-![chanon บน iPadOS](chanon.png)
-
-#### sahasap — Android (Termius)
-
-![sahasap บน Android](sahasap.jpg)
+![chanon บน iPadOS](/images/chanon-lc.png)
 
 ---
 
